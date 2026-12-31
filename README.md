@@ -2,6 +2,8 @@
 
 # inboxmcp
 
+[![MCP Badge](https://lobehub.com/badge/mcp/inboxmcp)](https://lobehub.com/mcp/inboxmcp)
+
 Connect your email to AI assistants: search and read mail, draft and schedule replies, and organize folders. Works with IMAP mailboxes and Microsoft 365 work accounts, across several mailboxes.
 
 inboxmcp is a hosted MCP server by [SERGO GmbH](https://inboxmcp.io/en/). This repository holds the public listing information.
