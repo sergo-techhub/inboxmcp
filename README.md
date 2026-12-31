@@ -45,7 +45,7 @@ Example configuration:
 | Tool | What it does |
 | --- | --- |
 | `list_mailboxes` | Lists all mailboxes the current user has configured. |
-| `list_folders` | Lists all folders of a mailbox. |
+| `list_folders` | Lists the folders of a mailbox with their message counts. |
 | `search_mails` | Searches one folder by sender, subject, body and date, newest first. Messages and their read status stay unchanged. |
 | `read_mail` | Reads one message with its body, headers and attachment names. |
 | `read_mail_chunk` | Reads a further part of a very long message. |
@@ -57,7 +57,7 @@ Example configuration:
 | Tool | What it does |
 | --- | --- |
 | `draft_mail` | Saves a new draft, reply or forward in the Drafts folder. |
-| `edit_draft` | Changes the text of an existing draft and keeps the quoted original. |
+| `edit_draft` | Changes the text, subject or recipients of an existing draft. Everything else stays, including the quoted original. |
 | `send_mail` | Sends a mail, reply or forward from the mailbox, once sending is enabled for the account and the mailbox. |
 | `schedule_mail` | Schedules a mail to be sent later, up to 90 days ahead. |
 | `list_scheduled_mails` | Lists scheduled mails, the next one first. |

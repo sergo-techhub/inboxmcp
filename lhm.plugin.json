@@ -1,7 +1,7 @@
 {
   "identifier": "inboxmcp",
   "name": "inboxmcp",
-  "version": "2.3.0",
+  "version": "2.3.2",
   "description": "Connect your email to AI assistants: search and read mail, draft and schedule replies, and organize folders. Works with IMAP mailboxes and Microsoft 365 work accounts, across several mailboxes.",
   "author": "SERGO GmbH",
   "authorUrl": "https://inboxmcp.io/en/",
@@ -49,7 +49,7 @@
     {
       "name": "list_folders",
       "title": "List folders",
-      "description": "Lists all folders of a mailbox.",
+      "description": "Lists the folders of a mailbox with their message counts.",
       "annotations": {
         "destructiveHint": false,
         "idempotentHint": true,
@@ -126,7 +126,7 @@
     {
       "name": "edit_draft",
       "title": "Edit draft",
-      "description": "Changes the text of an existing draft and keeps the quoted original.",
+      "description": "Changes the text, subject or recipients of an existing draft. Everything else stays, including the quoted original.",
       "annotations": {
         "destructiveHint": true,
         "idempotentHint": false,
