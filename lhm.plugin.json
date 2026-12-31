@@ -266,5 +266,55 @@
         "openWorldHint": true
       }
     }
+  ],
+  "prompts": [
+    {
+      "name": "daily_inbox_triage",
+      "description": "Sorts unread mail: moves newsletters and action items into folders and summarizes what stays in the inbox.",
+      "arguments": [
+        {
+          "name": "promoFolder",
+          "description": "Folder for promotional mail and newsletters. Created if missing.",
+          "required": false
+        },
+        {
+          "name": "todoFolder",
+          "description": "Folder for messages that need an action later. Created if missing.",
+          "required": false
+        }
+      ]
+    },
+    {
+      "name": "weekly_catchup",
+      "description": "Summarizes the last days of mail across all your mailboxes, for example after a holiday.",
+      "arguments": [
+        {
+          "name": "days",
+          "description": "How many days back to summarize. Default 7.",
+          "required": false
+        },
+        {
+          "name": "topSenders",
+          "description": "Maximum number of senders in the summary. Default 10.",
+          "required": false
+        }
+      ]
+    },
+    {
+      "name": "draft_replies",
+      "description": "Goes through unread mail and saves reply drafts in the Drafts folder for you to review.",
+      "arguments": [
+        {
+          "name": "tone",
+          "description": "Tone for the drafts, for example \"friendly\" or \"short and direct\".",
+          "required": false
+        },
+        {
+          "name": "senderFilter",
+          "description": "Only consider mail from senders containing this text.",
+          "required": false
+        }
+      ]
+    }
   ]
 }

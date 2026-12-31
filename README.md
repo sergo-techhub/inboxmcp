@@ -79,6 +79,14 @@ Example configuration:
 | `update_mail_flags` | Marks messages as read or unread and sets or clears the flag. |
 | `categorize_mails` | Adds or removes categories on messages. |
 
+## Prompts
+
+| Prompt | What it does |
+| --- | --- |
+| `daily_inbox_triage` | Sorts unread mail: moves newsletters and action items into folders and summarizes what stays in the inbox. |
+| `weekly_catchup` | Summarizes the last days of mail across all your mailboxes, for example after a holiday. |
+| `draft_replies` | Goes through unread mail and saves reply drafts in the Drafts folder for you to review. |
+
 ## Plans
 
 The Free plan includes one mailbox with read access and 500 calls per month. Paid plans add the write tools. See [pricing](https://inboxmcp.io/en/pricing/).
